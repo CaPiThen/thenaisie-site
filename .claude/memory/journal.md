@@ -127,3 +127,5 @@ Même jour, retours suivants : double filet en tête des Mentions légales corri
 Photo de l'accueil recadrée modérément à la demande de Pierre (1000x1120, plafond noir retiré, table et bouteilles gardées). Sources des trois photos supprimées du NAS avec son accord.
 
 2026-11-16 : photo de l'accueil recadrée plus serré à la demande de Pierre (700x800, repartie de la version entière du commit 677a5cc).
+
+2026-11-17 : photo de l'accueil recadrée en portrait serré, visage et épaules (450x450, depuis la version entière du commit 677a5cc), la table disparaît. Le goulot d'une bouteille reste visible : il est juste sous le menton, on ne peut pas le retirer sans couper les épaules.
