@@ -187,7 +187,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 <p>Je ne détaille volontairement pas les indications, les doses ni les effets indésirables : c'est le terrain de votre gastro-entérologue, et me lire ne doit jamais remplacer cette conversation. Le point que je veux faire passer est ailleurs : <strong>la palette thérapeutique s'est considérablement élargie</strong>. Si une ligne de traitement échoue, il en reste d'autres.</p>
 
 <div class="callout">
-<span class="callout-label">L'observance, cette discipline ingrate qui change tout</span>
+<span class="callout-label">Prendre son traitement, même quand tout va bien</span>
 <p>Le piège classique, et j'y suis tombé, c'est d'alléger ou d'arrêter son traitement dès que ça va mieux. Le traitement d'entretien sert précisément à espacer les poussées : l'arrêter parce qu'on va bien, c'est retirer le filet parce qu'on ne tombe plus. Si un traitement vous pèse, effets secondaires ou contrainte, dites-le à votre médecin plutôt que de l'arrêter en silence.</p>
 </div>
 
@@ -197,7 +197,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 
 <div class="prose">
 
-<p>C'est le sujet sur lequel circulent le plus d'idées fausses, et j'en ai moi-même colporté au début. Soyons donc précis, en séparant ce qui est établi de ce qui relève du ressenti individuel.</p>
+<p>C'est le sujet sur lequel on lit le plus d'idées fausses, et j'y ai cru moi aussi au début. Soyons donc précis, en séparant ce qui est établi de ce qui relève du ressenti individuel.</p>
 
 <h3>Ce que l'alimentation ne fait pas</h3>
 
@@ -214,7 +214,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 <h3>Et surtout : y revenir vite</h3>
 
 <div class="callout callout--warn">
-<span class="callout-label">Le vrai risque n'est pas celui qu'on croit</span>
+<span class="callout-label">Le risque des restrictions qui durent</span>
 <p>L'afa insiste sur un point que j'ai mis trop longtemps à comprendre : <strong>le retour à une alimentation normale doit se faire à court terme</strong>, dès que les symptômes s'améliorent. Une restriction prolongée expose à des carences nutritionnelles et à des troubles du comportement alimentaire.<sup><a href="#src-afa-poussee">4</a></sup></p>
 <p>Le danger, quand on a eu très mal après un repas, c'est de retirer un aliment. Puis un autre. Puis dix. On finit avec une liste d'interdits longue comme le bras, une vie sociale amputée, et des carences, sans que la maladie en soit ralentie d'un jour.</p>
 </div>
@@ -224,7 +224,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 <ul>
 <li><strong>Tenir un journal alimentaire honnête</strong>, pendant quelques semaines, en notant aussi le sommeil et le niveau de stress. C'est le seul moyen de distinguer un vrai déclencheur d'une coïncidence. Sans données, on accuse le dernier aliment mangé, rarement le bon.</li>
 <li><strong>Réintroduire par test</strong>, un aliment à la fois, à distance d'une poussée. Si vous retirez cinq aliments d'un coup et que ça va mieux, vous ne saurez jamais lequel était en cause.</li>
-<li><strong>Se faire accompagner par un diététicien</strong>, idéalement habitué aux MICI. L'afa recommande cet accompagnement pour personnaliser les choix selon les symptômes.<sup><a href="#src-afa-poussee">4</a></sup> Peu de patients y pensent, et c'est regrettable.</li>
+<li><strong>Se faire accompagner par un diététicien</strong>, idéalement habitué aux MICI. L'afa recommande cet accompagnement pour personnaliser les choix selon les symptômes.<sup><a href="#src-afa-poussee">4</a></sup> Peu de patients y pensent, et c'est dommage.</li>
 <li><strong>Surveiller fer et vitamine D.</strong> Les carences sont fréquentes dans les MICI et se corrigent facilement une fois repérées, encore faut-il les doser. Parlez-en à votre médecin.</li>
 <li><strong>Limiter les ultra-transformés</strong>, ne serait-ce que parce que les émulsifiants figurent parmi les facteurs environnementaux étudiés par l'INSERM.<sup><a href="#src-inserm">1</a></sup> Une hygiène raisonnable, sans valeur de traitement.</li>
 </ul>

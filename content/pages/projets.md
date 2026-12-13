@@ -1,10 +1,10 @@
 Title: Projets
 Slug: projets
 Seotitle: Projets personnels : auto-hébergement, domotique, automatisation
-Subtitle: Ce que je construis en dehors des missions, et la manière dont cela fonctionne.
+Subtitle: Ce que je construis en dehors des missions, et comment ça fonctionne.
 Description: Les projets personnels de Pierre Thenaisie, expliqués avec des schémas : serveur auto-hébergé sur Proxmox, domotique Home Assistant, aquarium connecté, automatisations n8n et sites statiques.
 
-<p class="lead">Ces projets me servent de banc d'essai. J'y monte une architecture de bout en bout, je la casse, je la répare, puis j'observe ce qui résiste à l'usure du temps. Chaque section en expose le principe avant de le montrer en schéma.</p>
+<p class="lead">C'est ici que je fais mes essais. Je monte une installation complète, je la casse, je la répare, et je garde ce qui tient sur la durée. Chaque section explique le principe, puis le montre en schéma.</p>
 
 <nav class="toc" aria-label="Sommaire">
 <span class="toc-label">Sur cette page</span>
@@ -21,8 +21,8 @@ Description: Les projets personnels de Pierre Thenaisie, expliqués avec des sch
 <h2 id="infrastructure">Un serveur à la maison</h2>
 
 <div class="prose">
-<p>La plupart des services dont je me sers tournent chez moi plutôt que chez un fournisseur. J'y tiens pour deux raisons : savoir où dorment mes données, et pouvoir réparer moi-même ce qui tombe en panne.</p>
-<p>Tout repose sur une seule machine, pilotée par Proxmox. Proxmox est un hyperviseur : il découpe un ordinateur en plusieurs petits ordinateurs indépendants, qu'on appelle des conteneurs. Chaque service a le sien. Si l'un d'eux tombe ou qu'une mise à jour tourne mal, les autres poursuivent leur travail.</p>
+<p>La plupart des services dont je me sers tournent chez moi plutôt que chez un fournisseur. Je veux savoir où sont mes données, et pouvoir réparer moi-même ce qui tombe en panne.</p>
+<p>Tout repose sur une seule machine, pilotée par Proxmox. Proxmox est un hyperviseur : il découpe un ordinateur en plusieurs petits ordinateurs indépendants, qu'on appelle des conteneurs. Chaque service a le sien. Si l'un plante, ou si je rate une mise à jour, les autres continuent de tourner.</p>
 <p>À côté, un NAS garde les fichiers : documents, photos, sauvegardes. Les services viennent y lire et y écrire, mais les données ne vivent jamais dans les conteneurs eux-mêmes. On peut donc reconstruire un service sans rien perdre.</p>
 </div>
 
@@ -48,7 +48,7 @@ Description: Les projets personnels de Pierre Thenaisie, expliqués avec des sch
 <h2 id="domotique">La domotique</h2>
 
 <div class="prose">
-<p>Home Assistant est le chef d'orchestre du logement. Il reçoit les mesures des capteurs, applique les règles que j'ai écrites et garde l'historique.</p>
+<p>Home Assistant centralise tout ce qui se passe dans le logement. Il reçoit les mesures des capteurs, applique les règles que j'ai écrites et garde l'historique.</p>
 <p>La difficulté tient aux langues que parlent les appareils. Zigbee est un réseau radio très économe, pensé pour des capteurs sur pile. MQTT est une messagerie légère : un appareil publie une valeur, ceux qui sont abonnés la reçoivent. Matter est un standard plus récent, censé mettre les fabricants d'accord. Home Assistant traduit tout cela dans un seul langage, et c'est ce qui permet à un capteur d'une marque de piloter un appareil d'une autre.</p>
 <p>Le chantier du moment porte sur l'optimisation d'une pompe à chaleur.</p>
 </div>
@@ -64,12 +64,12 @@ Description: Les projets personnels de Pierre Thenaisie, expliqués avec des sch
 <h2 id="aquarium">L'aquarium connecté</h2>
 
 <div class="prose">
-<p>C'est le projet qui démarre. Il concerne un bac de discus, des poissons exigeants sur la qualité de l'eau. Il s'agit de veiller sur le bac en continu plutôt que par contrôles épisodiques, et d'en automatiser les repas.</p>
+<p>C'est mon projet en cours. Il concerne un bac de discus, des poissons exigeants sur la qualité de l'eau. Je veux suivre l'eau en continu au lieu de faire des tests de temps en temps, et automatiser les repas.</p>
 <h3>Mesurer l'eau en continu</h3>
 <p>Trois sondes plongent dans le bac : le pH, la température et la conductivité, qui renseigne sur la quantité de minéraux dissous. Un microcontrôleur ESP32 lit les sondes et envoie les valeurs en Zigbee à Home Assistant, qui trace les courbes.</p>
-<p>La mesure demande de la rigueur. Une sonde de pH dérive en quelques semaines : il faut l'étalonner avec des solutions de référence, puis recommencer régulièrement. Le nitrate, lui, restera mesuré à la main. Je n'ai pas trouvé de capteur à la fois fiable et abordable, et un chiffre faux affiché en permanence trompe davantage que l'absence de chiffre.</p>
+<p>La mesure demande de la rigueur. Une sonde de pH dérive en quelques semaines : il faut l'étalonner avec des solutions de référence, puis recommencer régulièrement. Le nitrate, lui, restera mesuré à la main. Je n'ai pas trouvé de capteur à la fois fiable et abordable, et je préfère pas de chiffre du tout à un chiffre faux affiché en permanence.</p>
 <h3>Nourrir à heure fixe</h3>
-<p>Le distributeur est un disque percé d'une fente, imprimé en 3D et monté sur un servomoteur. Quand la fente passe sous la réserve, une dose de granulés tombe. L'horaire des repas se règle dans Home Assistant, si bien que le modifier ne demande pas de toucher à l'électronique.</p>
+<p>Le distributeur est un disque percé d'une fente, imprimé en 3D et monté sur un servomoteur. Quand la fente passe sous la réserve, une dose de granulés tombe. L'horaire des repas se règle dans Home Assistant : pour le changer, je n'ai pas besoin de toucher à l'électronique.</p>
 <p>Le projet en est à la conception. Le matériel est choisi, le montage reste à faire.</p>
 </div>
 
@@ -91,7 +91,7 @@ Description: Les projets personnels de Pierre Thenaisie, expliqués avec des sch
 <h2 id="automatisations">Les automatisations</h2>
 
 <div class="prose">
-<p>n8n est un outil qui enchaîne des actions entre plusieurs services, sous la forme d'un schéma que l'on dessine à l'écran. Je lui confie les tâches qui reviennent chaque semaine et que j'accomplissais à la main.</p>
+<p>n8n est un outil qui enchaîne des actions entre plusieurs services, sous la forme d'un schéma que l'on dessine à l'écran. Je m'en sers pour les tâches qui reviennent chaque semaine et que je faisais à la main.</p>
 <p>Chaque matin, un flux lit les newsletters arrivées dans ma boîte, les fait résumer par un modèle de langage et m'envoie un seul récapitulatif. Un autre prépare mon planning de la semaine à partir de mes tâches. Un troisième récupère mes séances de course sur Strava pour alimenter le suivi de mon plan d'entraînement.</p>
 <p>Le principe est toujours le même : un déclencheur, une collecte, un traitement, un résultat lisible. Quand un flux casse, je sais à quelle étape regarder.</p>
 </div>
@@ -111,7 +111,7 @@ Description: Les projets personnels de Pierre Thenaisie, expliqués avec des sch
 <div class="prose">
 <p>Ce site est un site statique : il n'y a pas de base de données ni de programme qui tourne à chaque visite. J'écris les pages dans des fichiers texte, un générateur nommé Pelican les assemble en pages web, et le résultat est publié tel quel. Les pages se chargent vite, et il n'y a presque rien à pirater.</p>
 <p>Il n'utilise ni cookie ni traceur, et ses polices sont servies par le site lui-même. La publication est automatique : j'enregistre une modification, et la nouvelle version est en ligne quelques minutes plus tard.</p>
-<p>Sur la même base, j'ai construit deux sites pour des proches, un club associatif et un cabinet libéral. L'exercice m'a appris à écrire pour un public qui n'est pas le mien, et à livrer un ouvrage que d'autres peuvent entretenir après moi.</p>
+<p>Sur la même base, j'ai construit deux sites pour des proches, un club associatif et un cabinet libéral. Il a fallu écrire pour des lecteurs qui ne sont pas les miens, et livrer des sites que d'autres sauront mettre à jour sans moi.</p>
 </div>
 
 <div class="schema">
@@ -127,6 +127,6 @@ Description: Les projets personnels de Pierre Thenaisie, expliqués avec des sch
 
 <div class="prose">
 <p>Je documente chaque décision au moment où je la prends, avec la raison et les options écartées. Six mois plus tard, c'est ce qui me permet de reprendre un projet sans tout redécouvrir.</p>
-<p>Je vérifie sur le système réel plutôt que de me fier au raisonnement. Une configuration qui paraît correcte sur le papier ne prouve rien tant que le service n'a pas répondu.</p>
+<p>Je vérifie toujours sur le système réel. Une configuration qui paraît correcte sur le papier ne prouve rien tant que le service n'a pas répondu.</p>
 <p>Une question sur l'un de ces projets ? <a href="https://www.linkedin.com/in/pierre-thenaisie/">Écrivez-moi sur LinkedIn</a>.</p>
 </div>

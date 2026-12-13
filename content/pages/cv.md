@@ -3,7 +3,7 @@ Slug: cv
 Portrait: images/portrait.webp
 Portraitalt: Portrait de Pierre Thenaisie
 Seotitle: Parcours et CV de Pierre Thenaisie, consultant chez PwC
-Subtitle: Quatre entreprises, une même question : comment une organisation fonctionne-t-elle réellement, et comment l'aider à mieux tourner ?
+Subtitle: Quatre entreprises, et toujours la même question : comment une organisation fonctionne vraiment, et ce qu'on peut faire pour qu'elle tourne mieux.
 Description: Le parcours de Pierre Thenaisie : consultant chez PwC après Accenture, ENGIE et SUEZ, ingénieur ESILV et diplômé de l'EM Normandie. Expériences, formation, compétences.
 
 <nav class="toc" aria-label="Sommaire">
@@ -136,5 +136,5 @@ Description: Le parcours de Pierre Thenaisie : consultant chez PwC après Accent
 <h2 id="contact">Me contacter</h2>
 
 <div class="prose">
-<p>Le plus simple reste de m'écrire sur <a href="https://www.linkedin.com/in/pierre-thenaisie/">LinkedIn</a>.</p>
+<p>Le plus simple est de m'écrire sur <a href="https://www.linkedin.com/in/pierre-thenaisie/">LinkedIn</a>.</p>
 </div>
