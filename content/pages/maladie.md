@@ -203,7 +203,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 
 <p>Point capital, et contre-intuitif : <strong>l'alimentation ne modifie pas le cours de la maladie</strong>, et il n'y a donc pas lieu d'imposer un régime particulier au long cours. L'alimentation doit rester diversifiée et équilibrée.<sup><a href="#src-afa-poussee">4</a></sup></p>
 
-<p>Autrement dit : aucun régime ne vous guérira, et aucun aliment n'a « causé » votre maladie. Ce qui ne veut pas dire que ce que vous mangez n'a aucun effet sur votre <em>confort</em>. C'est très différent.</p>
+<p>Autrement dit : aucun régime ne vous guérira, et aucun aliment n'a « causé » votre maladie. Ce qui ne veut pas dire que ce que vous mangez n'a aucun effet sur votre <em>confort</em>.</p>
 
 <h3>En poussée : soulager, temporairement</h3>
 
@@ -240,7 +240,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 
 <div class="prose">
 
-<p>Pendant des années, on a dit aux patients que leur maladie était « dans la tête ». C'est faux, et c'était violent. Mais l'inverse (prétendre que le psychisme n'a aucun rôle) est faux aussi. La réalité est plus intéressante.</p>
+<p>Pendant des années, on a dit aux patients que leur maladie était « dans la tête ». C'est faux, et c'était violent. Mais l'inverse (prétendre que le psychisme n'a aucun rôle) est faux aussi. Les deux agissent l'un sur l'autre, et on commence à comprendre comment.</p>
 
 <p><strong>Le stress ne cause pas la RCH.</strong> En revanche, il est reconnu comme un facteur aggravant, capable de déclencher ou d'amplifier une poussée. Il agit à plusieurs niveaux : il modifie la composition du microbiote, augmente la perméabilité de la muqueuse digestive et perturbe le fonctionnement du système immunitaire.<sup><a href="#src-stress-fr">5</a></sup></p>
 
@@ -296,7 +296,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 <li><strong>Le sport d'endurance</strong>, à intensité modérée et régulière. La course à pied et l'aviron m'ont plus apporté que n'importe quelle application de méditation, mais l'un n'exclut pas l'autre. Adaptez l'intensité à votre état du moment : en poussée, marcher est déjà du sport.</li>
 <li><strong>Protéger le sommeil</strong>, en priorité absolue. Une nuit courte se paie le lendemain, sur les intestins comme sur l'humeur.</li>
 <li><strong>Nommer la charge mentale plutôt que la subir.</strong> Ce qui m'épuisait, c'était l'imprévisibilité, celle de la maladie surtout, bien plus que la quantité de travail. Reprendre du contrôle là où c'est possible réduit vraiment la tension.</li>
-<li><strong>Demander de l'aide psychologique sans attendre le fond du trou.</strong> Vivre avec une maladie chronique à vingt ans, c'est un deuil de l'insouciance. Ça se travaille, et demander de l'aide est une force.</li>
+<li><strong>Demander de l'aide psychologique sans attendre le fond du trou.</strong> Vivre avec une maladie chronique à vingt ans, c'est un deuil de l'insouciance. Ça se travaille, et mieux vaut ne pas le faire seul.</li>
 <li><strong>Parler de la maladie à son entourage proche</strong>, au moins quelques personnes. Le secret coûte cher en énergie, et devoir inventer des excuses pour annuler est plus épuisant que d'expliquer une fois.</li>
 </ul>
 
