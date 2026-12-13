@@ -17,7 +17,7 @@
 <section class="hero">
   <div class="hero__texte">
     <h1>Consultant en transformation des processus métier.</h1>
-    <p class="hero__intro">Je m'appelle Pierre Thenaisie. J'ai fait une école d'ingénieurs, puis une école de management. Mon métier consiste à comprendre comment le travail circule vraiment dans une entreprise, puis à le simplifier et à automatiser ce qui peut l'être.</p>
+    <p class="hero__intro">Je m'appelle Pierre Thenaisie. J'ai fait une école d'ingénieurs, puis une école de management, et je suis consultant chez PwC. En ce moment, je coordonne un programme qui change la façon de travailler de plusieurs équipes dans un grand groupe.</p>
     <p class="hero__actions">
       <a class="btn btn--plein" href="{{ SITEURL }}/cv/">Voir mon parcours</a>
       <a class="btn" href="https://www.linkedin.com/in/pierre-thenaisie/" rel="noopener">Me contacter sur LinkedIn</a>
@@ -36,11 +36,11 @@
 <section class="methode" aria-labelledby="t-methode">
   <div class="methode__tete">
   <div>
-  <h2 id="t-methode" class="methode__titre">Une mission, balise par balise</h2>
-  <p class="methode__intro">Je travaille à peu près toujours de la même façon, de mon premier jour chez le client jusqu'au moment où l'équipe n'a plus besoin de moi.</p>
+  <h2 id="t-methode" class="methode__titre">Comment je travaille, balise par balise</h2>
+  <p class="methode__intro">Mes missions changent souvent, alors je décris plutôt ma façon de travailler sur celle en cours. C'est un programme qui réorganise le travail de plusieurs équipes, et j'en tiens la coordination.</p>
   </div>
   <div class="carte">
-    <p class="carte__titre">Une mission, du départ à l'arrivée</p>
+    <p class="carte__titre">Un programme, du départ à l'arrivée</p>
     <svg viewBox="0 0 1000 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
       <path class="carte__courbe" d="{{ HERO_CONTOURS_D }}"/>
       <path class="carte__courbe carte__courbe--maitresse" d="{{ HERO_CONTOURS_INDEX_D }}"/>
@@ -53,19 +53,19 @@
       <circle class="carte__poste" cx="768" cy="252" r="27"/>
       <circle class="carte__poste" cx="768" cy="252" r="17"/>
       <g class="carte__etiquette">
-        <text x="112" y="512"><tspan class="carte__num">Départ</tspan><tspan x="112" dy="28">Observer le terrain</tspan></text>
-        <text x="284" y="296"><tspan class="carte__num">1</tspan><tspan x="284" dy="28">Décrire le réel</tspan></text>
-        <text x="498" y="134"><tspan class="carte__num">2</tspan><tspan x="498" dy="28">Repérer ce qui bloque</tspan></text>
-        <text x="600" y="418"><tspan class="carte__num">3</tspan><tspan x="600" dy="28">Simplifier, automatiser</tspan></text>
-        <text x="962" y="196" text-anchor="end"><tspan class="carte__num">Arrivée</tspan><tspan x="962" dy="28">Accompagner les équipes</tspan></text>
+        <text x="112" y="512"><tspan class="carte__num">Départ</tspan><tspan x="112" dy="28">Poser le calendrier</tspan></text>
+        <text x="284" y="296"><tspan class="carte__num">1</tspan><tspan x="284" dy="28">Construire en atelier</tspan></text>
+        <text x="498" y="134"><tspan class="carte__num">2</tspan><tspan x="498" dy="28">Écrire ce qui est dit</tspan></text>
+        <text x="600" y="418"><tspan class="carte__num">3</tspan><tspan x="600" dy="28">Mêmes noms, mêmes dates</tspan></text>
+        <text x="962" y="196" text-anchor="end"><tspan class="carte__num">Arrivée</tspan><tspan x="962" dy="28">Rendre compte</tspan></text>
       </g>
     </svg>
     <ol class="etapes">
-      <li><span class="etapes__n">Départ</span> Observer le terrain</li>
-      <li><span class="etapes__n">1</span> Décrire le réel</li>
-      <li><span class="etapes__n">2</span> Repérer ce qui bloque</li>
-      <li><span class="etapes__n">3</span> Simplifier, automatiser</li>
-      <li><span class="etapes__n">Arrivée</span> Accompagner les équipes</li>
+      <li><span class="etapes__n">Départ</span> Poser le calendrier</li>
+      <li><span class="etapes__n">1</span> Construire en atelier</li>
+      <li><span class="etapes__n">2</span> Écrire ce qui est dit</li>
+      <li><span class="etapes__n">3</span> Mêmes noms, mêmes dates</li>
+      <li><span class="etapes__n">Arrivée</span> Rendre compte</li>
     </ol>
   </div>
   </div>
@@ -75,74 +75,63 @@
     <li class="balise">
       <div class="balise__texte">
         <p class="balise__n">Départ</p>
-        <h3>Observer le terrain</h3>
-        <p>Je commence par regarder les gens travailler. Ce que je vois un mardi matin ressemble rarement à ce que décrit la procédure.</p>
-        <p>Je note tout ce qui se fait à côté du circuit officiel : le fichier Excel que quelqu'un tient pour lui, le mail envoyé pour débloquer une validation. Les gens inventent ces détours quand le processus ne leur suffit pas, et ce sont eux qui me disent où chercher.</p>
+        <h3>Poser le calendrier</h3>
+        <p>Avant le premier atelier, je construis le calendrier à rebours, en partant de la date d'arrivée. Je pars des contraintes des gens : leurs agendas, les vacances scolaires, les salles libres.</p>
+        <p>Les invitations partent ensuite par une macro qui vérifie chaque ligne et signale celles qui ne sont pas prêtes, sans rien envoyer. Avant de m'en servir, je l'ai essayée en m'envoyant les invitations à moi seul.</p>
       </div>
-      <div class="schema" role="img" aria-label="Schéma : le processus prévu enchaîne demande, validation et saisie. Le processus réel ajoute un fichier tenu à côté et une relance.">
-        <p class="flux__titre">Ce que dit la procédure</p>
-        <ol class="flux"><li>Demande</li><li>Validation</li><li>Saisie</li></ol>
-        <p class="flux__titre">Ce qui se passe vraiment</p>
-        <ol class="flux"><li>Demande</li><li class="flux--ecart">Fichier à côté</li><li class="flux--ecart">Relance</li><li>Validation</li><li>Saisie</li></ol>
+      <div class="schema" role="img" aria-label="Schéma : les contraintes des participants donnent un calendrier construit à rebours, puis des invitations vérifiées ligne par ligne.">
+        <ol class="flux"><li>Contraintes<small>agendas, vacances, salles</small></li><li>Calendrier<small>à rebours</small></li><li class="flux--auto">Invitations<small>vérifiées ligne par ligne</small></li></ol>
       </div>
     </li>
 
     <li class="balise">
       <div class="balise__texte">
         <p class="balise__n">Balise 1</p>
-        <h3>Décrire le réel</h3>
-        <p>Ensuite, je dessine ce que j'ai vu : qui fait quoi, dans quel ordre, avec quelle information. Le schéma tient sur une page, et chaque personne doit pouvoir y retrouver sa part du travail.</p>
-        <p>Je ne parle pas de solution tant que les équipes ne sont pas d'accord avec ce dessin.</p>
+        <h3>Construire en atelier</h3>
+        <p>Je prépare les ateliers pour que les gens y produisent quelque chose. Chaque sujet a son fichier, que l'on remplit ensemble pendant la séance plutôt que chacun de son côté après coup.</p>
+        <p>J'organise la salle pour que plusieurs groupes avancent en même temps, et que chacun voie ce qu'il attend des autres.</p>
       </div>
-      <div class="schema" role="img" aria-label="Schéma en couloirs : le demandeur crée la demande, le responsable la valide, la gestion la contrôle puis la saisit.">
-        <div class="couloirs">
-          <span class="couloirs__nom r1">Demandeur</span><span class="couloirs__case c1">Crée la demande</span>
-          <span class="couloirs__nom r2">Responsable</span><span class="couloirs__case c2">Valide</span>
-          <span class="couloirs__nom r3">Gestion</span><span class="couloirs__paire"><span class="couloirs__case c3">Contrôle</span><span class="couloirs__case c4">Saisit</span></span>
-        </div>
+      <div class="schema" role="img" aria-label="Schéma : un fichier préparé par sujet, rempli par l'équipe pendant la séance, avec les dépendances entre groupes visibles.">
+        <ol class="flux"><li>Fichier préparé<small>un par sujet</small></li><li>Rempli en séance<small>par l'équipe</small></li><li class="flux--auto">Dépendances visibles<small>entre les groupes</small></li></ol>
       </div>
     </li>
 
     <li class="balise">
       <div class="balise__texte">
         <p class="balise__n">Balise 2</p>
-        <h3>Repérer ce qui bloque</h3>
-        <p>Sur ce schéma, je cherche les moments où un dossier attend, les informations saisies deux fois, et les décisions prises sur une donnée dont personne n'est sûr.</p>
-        <p>C'est sur ce dernier point que je suis le plus exigeant. Je le dois à mes missions de gouvernance des données, en particulier pour le ministère des Armées.</p>
+        <h3>Écrire ce qui est dit</h3>
+        <p>Après chaque réunion, j'écris un compte rendu. Chaque action y a un porteur, et je sépare ce qui a été décidé de ce qui a seulement été discuté.</p>
+        <p>Je le relis avant de l'envoyer, pour vérifier que rien n'y est inventé et que rien n'y est dit deux fois.</p>
       </div>
-      <div class="schema" role="img" aria-label="Schéma : entre la demande et la saisie, la validation est un point d'attente et le contrôle impose une ressaisie.">
-        <ol class="flux"><li>Demande</li><li class="flux--alerte">Validation<small>attente</small></li><li class="flux--alerte">Contrôle<small>ressaisie</small></li><li>Saisie</li></ol>
+      <div class="schema" role="img" aria-label="Schéma : la réunion donne un compte rendu relu avant envoi, puis des actions qui ont chacune un porteur.">
+        <ol class="flux"><li>Réunion</li><li>Compte rendu<small>relu avant envoi</small></li><li class="flux--auto">Actions<small>chacune avec un porteur</small></li></ol>
       </div>
     </li>
 
     <li class="balise">
       <div class="balise__texte">
         <p class="balise__n">Balise 3</p>
-        <h3>Simplifier, puis automatiser</h3>
-        <p>Je retire d'abord les étapes qui ne servent plus à personne. Automatiser une étape inutile, c'est seulement la faire plus vite.</p>
-        <p>Le plus difficile vient après : choisir ce qu'on confie à la machine. Je l'ai compris pendant mon DUT, sur un prototype de cabine d'avion pilotée par IA. Décider de ce que nous n'automatiserions pas a été plus difficile que de programmer le reste.</p>
+        <h3>Mêmes noms, mêmes dates</h3>
+        <p>Sur un programme de plusieurs mois, une même date apparaît dans un planning, une présentation et une invitation. Si elle change à un endroit, elle doit changer partout.</p>
+        <p>Je produis donc la plupart de mes supports par script, à partir d'une seule source. Avant de livrer, je cherche dans tous les fichiers les noms et les dates qui ne sont plus valables.</p>
       </div>
-      <div class="schema" role="img" aria-label="Schéma avant et après : cinq étapes avant, trois après, dont une saisie automatisée et une validation qui reste humaine.">
-        <p class="flux__titre">Avant</p>
-        <ol class="flux"><li>Demande</li><li>Relance</li><li>Validation</li><li>Contrôle</li><li>Saisie</li></ol>
-        <p class="flux__titre">Après</p>
-        <ol class="flux"><li>Demande</li><li>Validation<small>reste humaine</small></li><li class="flux--auto">Saisie<small>automatisée</small></li></ol>
+      <div class="schema" role="img" aria-label="Schéma : une seule source de noms et de dates alimente des scripts, qui produisent le planning, les présentations et les invitations.">
+        <ol class="flux"><li>Une seule source<small>noms et dates</small></li><li>Scripts</li><li class="flux--auto">Supports<small>planning, présentations, invitations</small></li></ol>
       </div>
     </li>
 
     <li class="balise balise--arrivee">
       <div class="balise__texte">
         <p class="balise__n">Arrivée</p>
-        <h3>Accompagner les équipes</h3>
-        <p>Un nouveau processus ne sert à rien si personne ne l'utilise. Je forme les équipes, j'anime des ateliers et des webinaires, et je suis le plan d'action dans la durée.</p>
-        <p>Je considère la mission terminée quand les équipes travaillent de la nouvelle façon sans avoir besoin de moi.</p>
+        <h3>Rendre compte</h3>
+        <p>Pour quelqu'un qui n'a pas suivi les réunions, je résume l'avancement sur une page. On y lit ce qui est acquis et avec qui cela a été partagé, qui porte la suite et pour quand, et les risques avec leur niveau.</p>
+        <p>J'y distingue aussi ce que je propose de ce qui a été validé.</p>
       </div>
-      <div class="schema" role="img" aria-label="Schéma : formation, puis premiers usages, puis pratique installée.">
-        <ol class="flux"><li>Formation</li><li>Premiers usages</li><li class="flux--auto">Pratique installée</li></ol>
+      <div class="schema" role="img" aria-label="Schéma de la fiche de suivi : ce qui est acquis, la suite avec son porteur et sa date, puis les risques avec leur niveau.">
+        <ol class="flux"><li>Acquis<small>et avec qui c'est partagé</small></li><li>Suite<small>porteur et date</small></li><li class="flux--alerte">Risques<small>avec leur niveau</small></li></ol>
       </div>
     </li>
 
-  </ol>
 </section>
 
 <section class="reperes" aria-label="Employeurs">
@@ -152,6 +141,7 @@
 <section class="bloc" aria-labelledby="t-ailleurs">
   <h2 id="t-ailleurs" class="bloc__titre">En dehors des missions</h2>
   <div class="bloc__corps">
+    <p>Je garde les mêmes habitudes chez moi. J'y fais tourner un petit serveur, une domotique et des automatisations, et j'y note chaque décision avec sa raison, comme sur une mission.</p>
     <ul class="ailleurs">
       <li>
         <a href="{{ SITEURL }}/projets/">
