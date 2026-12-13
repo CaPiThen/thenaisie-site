@@ -1,6 +1,6 @@
 Title: Galerie
 Slug: galerie
-Subtitle: Quelques photos que j'ai prises et que j'aime bien.
+Subtitle: Quelques images que j'ai prises, et auxquelles je reviens volontiers.
 Description: La galerie photo de Pierre Thenaisie : une sélection d'images personnelles, à ouvrir en grand.
 Seotitle: Galerie photo de Pierre Thenaisie
 

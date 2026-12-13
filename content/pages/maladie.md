@@ -31,9 +31,9 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 
 <div class="prose">
 
-<p>Je suis persuadé que rien n'arrive jamais sans rien, mais surtout sans raison. Je pense aussi qu'on peut toujours modifier ce qu'on appelle le destin.</p>
+<p>Je suis persuadé que rien n'arrive sans raison. Je crois pourtant qu'on peut infléchir ce qu'on appelle le destin.</p>
 
-<p>Les Vikings étaient convaincus que le fil rouge de leur destin était tracé, qu'il leur était impossible d'en modifier le cours sans froisser les dieux. Ils acceptaient le sort qui leur était réservé&nbsp;: si un accident survenait, c'est que leurs divinités en avaient décidé ainsi. Mais cette habitude a maintenant plus de dix siècles, et je préfère croire qu'on garde une prise sur ce qui nous arrive. Y compris sur une maladie chronique.</p>
+<p>Les Vikings étaient convaincus que le fil rouge de leur destin était tracé, qu'il leur était impossible d'en modifier le cours sans froisser les dieux. Ils acceptaient le sort qui leur était réservé&nbsp;: si un accident survenait, c'est que leurs divinités en avaient décidé ainsi. Cette croyance a plus de dix siècles, et je préfère penser que nous gardons prise sur ce qui nous arrive, y compris sur une maladie chronique.</p>
 
 <p>Longtemps, j'ai cru que mon corps suivrait toujours. Douze ans de basketball, dix ans d'athlétisme, des qualifications aux championnats de France juniors : le corps était un outil fiable, qui répondait. Puis il a cessé de répondre.</p>
 
@@ -187,7 +187,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 <p>Je ne détaille volontairement pas les indications, les doses ni les effets indésirables : c'est le terrain de votre gastro-entérologue, et me lire ne doit jamais remplacer cette conversation. Le point que je veux faire passer est ailleurs : <strong>la palette thérapeutique s'est considérablement élargie</strong>. Si une ligne de traitement échoue, il en reste d'autres.</p>
 
 <div class="callout">
-<span class="callout-label">L'observance, ce truc ennuyeux qui change tout</span>
+<span class="callout-label">L'observance, cette discipline ingrate qui change tout</span>
 <p>Le piège classique, et j'y suis tombé, c'est d'alléger ou d'arrêter son traitement dès que ça va mieux. Le traitement d'entretien sert précisément à espacer les poussées : l'arrêter parce qu'on va bien, c'est retirer le filet parce qu'on ne tombe plus. Si un traitement vous pèse, effets secondaires ou contrainte, dites-le à votre médecin plutôt que de l'arrêter en silence.</p>
 </div>
 
@@ -197,7 +197,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 
 <div class="prose">
 
-<p>C'est le sujet sur lequel on lit le plus de bêtises, moi compris à mes débuts. Alors soyons précis, en séparant ce qui est établi de ce qui relève du ressenti individuel.</p>
+<p>C'est le sujet sur lequel circulent le plus d'idées fausses, et j'en ai moi-même colporté au début. Soyons donc précis, en séparant ce qui est établi de ce qui relève du ressenti individuel.</p>
 
 <h3>Ce que l'alimentation ne fait pas</h3>
 
@@ -224,7 +224,7 @@ Description: Un guide sourcé sur la rectocolite hémorragique (RCH) : comprendr
 <ul>
 <li><strong>Tenir un journal alimentaire honnête</strong>, pendant quelques semaines, en notant aussi le sommeil et le niveau de stress. C'est le seul moyen de distinguer un vrai déclencheur d'une coïncidence. Sans données, on accuse le dernier aliment mangé, rarement le bon.</li>
 <li><strong>Réintroduire par test</strong>, un aliment à la fois, à distance d'une poussée. Si vous retirez cinq aliments d'un coup et que ça va mieux, vous ne saurez jamais lequel était en cause.</li>
-<li><strong>Se faire accompagner par un diététicien</strong>, idéalement habitué aux MICI. L'afa recommande cet accompagnement pour personnaliser les choix selon les symptômes.<sup><a href="#src-afa-poussee">4</a></sup> C'est un réflexe que peu de patients ont, et c'est dommage.</li>
+<li><strong>Se faire accompagner par un diététicien</strong>, idéalement habitué aux MICI. L'afa recommande cet accompagnement pour personnaliser les choix selon les symptômes.<sup><a href="#src-afa-poussee">4</a></sup> Peu de patients y pensent, et c'est regrettable.</li>
 <li><strong>Surveiller fer et vitamine D.</strong> Les carences sont fréquentes dans les MICI et se corrigent facilement une fois repérées, encore faut-il les doser. Parlez-en à votre médecin.</li>
 <li><strong>Limiter les ultra-transformés</strong>, ne serait-ce que parce que les émulsifiants figurent parmi les facteurs environnementaux étudiés par l'INSERM.<sup><a href="#src-inserm">1</a></sup> Une hygiène raisonnable, sans valeur de traitement.</li>
 </ul>
